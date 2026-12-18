@@ -1,0 +1,9 @@
+.work/
+evidence/
+output/
+__pycache__/
+.env
+*.exe
+*.zip
+*.docx
+*.pdf
